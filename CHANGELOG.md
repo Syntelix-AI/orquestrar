@@ -4,6 +4,9 @@ Todas as mudanças relevantes do orquestrar. O formato segue [Keep a Changelog](
 
 ## [Não lançado]
 
+### Alterado
+- O site usa o ícone da Syntelix servido na raiz de `skills.syntelix.ia.br`, no lugar do ícone provisório embutido no HTML.
+
 ### Adicionado
 - Repositório preparado para ser público: README em português e inglês, guia de contribuição, código de conduta, política de segurança, modelos de issue e de pull request.
 - Site no GitHub Pages com instalação por app, explicação do método e resultados dos evals.
