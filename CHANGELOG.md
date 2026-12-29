@@ -5,6 +5,8 @@ Todas as mudanças relevantes do orquestrar. O formato segue [Keep a Changelog](
 ## [Não lançado]
 
 ### Alterado
+- Site refeito (pt-BR e inglês): identidade visual da Syntelix, cabeçalho fixo com instalação sempre à mão, resposta real de um teste logo na abertura, comparação com e sem o plugin, fases em raia (você e o agente), resultados em tabela com os limites do teste e instalação com o .zip em destaque.
+- A comparação da página passou a citar trechos que estão de fato nas respostas guardadas em `evals/`.
 - O site usa o ícone da Syntelix servido na raiz de `skills.syntelix.ia.br`, no lugar do ícone provisório embutido no HTML.
 
 ### Adicionado
